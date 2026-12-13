@@ -26,9 +26,9 @@
 			class="flex flex-wrap items-center justify-between gap-3 border-t border-b border-slate-900/15 py-2.5 dark:border-white/15"
 		>
 			<span class="eyebrow text-slate-700 dark:text-slate-300">VKF — Portfolio · Vol. VI</span>
-			<span class="eyebrow hidden text-slate-600 sm:inline dark:text-slate-400"
-				>Lisbon, PT · 38°N</span
-			>
+			<span class="eyebrow hidden text-slate-600 sm:inline dark:text-slate-400">
+				Lisbon, PT · 38°N
+			</span>
 		</div>
 	</div>
 
@@ -59,27 +59,31 @@
 				<div class="mt-8 max-w-xl space-y-4">
 					<p class="text-xl leading-relaxed text-slate-700 sm:text-2xl dark:text-slate-200">
 						I build
-						<span class="font-display font-medium text-slate-900 italic dark:text-white">clean</span
-						>,
-						<span class="font-display font-medium text-slate-900 italic dark:text-white"
-							>functional</span
-						>, and
-						<span class="font-display text-hoop-600 dark:text-hoop-400 font-medium italic"
-							>playful</span
-						>
+						<span class="font-display font-medium text-slate-900 italic dark:text-white">
+							clean
+						</span>,
+						<span class="font-display font-medium text-slate-900 italic dark:text-white">
+							functional
+						</span>, and
+						<span class="font-display text-hoop-600 dark:text-hoop-400 font-medium italic">
+							playful
+						</span>
 						web apps.
 					</p>
 
 					<p class="text-base text-slate-600 dark:text-slate-400">
 						Full stack developer in Lisbon, working in Rails, React and TypeScript. <span
-							class="whitespace-nowrap">Co-founder</span
+							class="whitespace-nowrap"
 						>
+							Co-founder
+						</span>
 						and CTO at
 						<a
 							href="/projects/upspeech"
 							class="decoration-hoop-500/60 hover:text-hoop-600 dark:hover:text-hoop-400 font-medium text-slate-900 underline underline-offset-4 dark:text-white"
-							>UpSpeech</a
-						>.
+						>
+							UpSpeech
+						</a>.
 					</p>
 
 					<p class="text-base text-slate-600 dark:text-slate-400">

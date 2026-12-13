@@ -15,5 +15,7 @@
 		: 'h-[0.24em] w-[0.195em]'} {className}"
 	viewBox="0 0 268 330"
 	aria-hidden="true"
-	focusable="false"><path d="M0 330H268L130 0Z" /></svg
+	focusable="false"
 >
+	<path d="M0 330H268L130 0Z" />
+</svg>

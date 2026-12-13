@@ -70,8 +70,9 @@
 				href={t.other.href}
 				hreflang={t.other.hreflang}
 				class="text-sm text-gray-600 underline-offset-4 hover:underline dark:text-gray-300"
-				>{t.other.text}</a
 			>
+				{t.other.text}
+			</a>
 
 			<button
 				onclick={handlePrint}
@@ -168,9 +169,9 @@
 							<h3 class="mb-2 sm:mb-0">{project.displayName}</h3>
 							<div class="project-links">
 								{#if project.website}
-									<a href={project.website} target="_blank" rel="noopener noreferrer"
-										>{t.viewLive}</a
-									>
+									<a href={project.website} target="_blank" rel="noopener noreferrer">
+										{t.viewLive}
+									</a>
 									<span class="project-url">{host(project.website)}</span>
 								{/if}
 								{#if project.githubUrl}

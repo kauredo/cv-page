@@ -28,8 +28,9 @@
 	>
 		<!-- The stop touches the last letter, so no whitespace before it. -->
 		{#if italicWord}
-			{parts.before}<span class="{italicColor} font-medium italic">{italicWord}</span
-			>{parts.after}{#if trailing}<Stop class="text-hoop-500 dark:text-hoop-400" />{/if}
+			{parts.before}<span class="{italicColor} font-medium italic">
+				{italicWord}
+			</span>{parts.after}{#if trailing}<Stop class="text-hoop-500 dark:text-hoop-400" />{/if}
 		{:else}
 			{title}{#if trailing}<Stop class="text-hoop-500 dark:text-hoop-400" />{/if}
 		{/if}

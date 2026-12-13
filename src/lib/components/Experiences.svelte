@@ -56,9 +56,9 @@
 							<h3 class="font-display text-xl font-bold text-slate-900 dark:text-white">
 								{exp.title}
 							</h3>
-							<span class="text-vasco-700 dark:text-vasco-300 text-sm font-semibold"
-								>@ {exp.company}</span
-							>
+							<span class="text-vasco-700 dark:text-vasco-300 text-sm font-semibold">
+								@ {exp.company}
+							</span>
 						</div>
 						<p
 							class="mt-1 font-mono text-[11px] tracking-wider text-slate-600 uppercase dark:text-slate-400"

@@ -218,16 +218,20 @@
 										href={project.website}
 										target="_blank"
 										rel="noopener noreferrer"
-										class="text-blue-600 hover:text-blue-800 hover:underline">View Live</a
+										class="text-blue-600 hover:text-blue-800 hover:underline"
 									>
+										View Live
+									</a>
 								{/if}
 								{#if project.githubUrl}
 									<a
 										href={project.githubUrl}
 										target="_blank"
 										rel="noopener noreferrer"
-										class="text-blue-600 hover:text-blue-800 hover:underline">GitHub</a
+										class="text-blue-600 hover:text-blue-800 hover:underline"
 									>
+										GitHub
+									</a>
 								{/if}
 							</div>
 						</div>
@@ -246,9 +250,10 @@
 					>
 						<span class="text-sm font-medium text-gray-800">{skill.name}</span>
 						{#if skill.yearsOfExperience}
-							<span class="text-xs text-gray-500"
-								>{skill.yearsOfExperience} {skill.yearsOfExperience === 1 ? 'year' : 'years'}</span
-							>
+							<span class="text-xs text-gray-500">
+								{skill.yearsOfExperience}
+								{skill.yearsOfExperience === 1 ? 'year' : 'years'}
+							</span>
 						{/if}
 					</div>
 				{/each}
@@ -270,8 +275,9 @@
 											target="_blank"
 											rel="noopener noreferrer"
 											class="text-vasco-800 hover:text-vasco-800 text-sm font-normal whitespace-nowrap hover:underline"
-											>Ver Certificado</a
 										>
+											Ver Certificado
+										</a>
 									{/if}
 								</h3>
 							</div>

@@ -38,8 +38,9 @@
 				<a
 					href="/privacy"
 					class="hover:text-hoop-600 active:text-hoop-700 focus-visible:ring-vasco-500 dark:hover:text-hoop-400 -mx-1 inline-block rounded px-1 py-1.5 transition-colors focus-visible:ring-2 focus-visible:outline-none"
-					>Privacy</a
 				>
+					Privacy
+				</a>
 			</p>
 		</div>
 
@@ -54,8 +55,9 @@
 						<a
 							href={product.href}
 							class="hover:text-hoop-600 active:text-hoop-700 focus-visible:ring-vasco-500 dark:hover:text-hoop-400 -mx-1 inline-block rounded px-1 py-1.5 font-mono text-xs text-slate-700 transition-colors focus-visible:ring-2 focus-visible:outline-none dark:text-slate-300"
-							>{product.host}</a
 						>
+							{product.host}
+						</a>
 					</li>
 				{/each}
 			</ul>
