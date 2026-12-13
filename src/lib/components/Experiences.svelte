@@ -46,6 +46,7 @@
 						<img
 							src={exp.logo}
 							alt=""
+							loading="lazy"
 							class="h-12 w-12 rounded-lg border border-slate-200 bg-white object-contain p-1.5 dark:border-slate-700 dark:bg-slate-800"
 							aria-hidden="true"
 						/>
