@@ -91,13 +91,15 @@
 					>
 						<span
 							class="border-hoop-400/60 group-hover:border-hoop-300 group-active:border-hoop-300 border-b pb-0.5 transition-colors"
-							>View case study</span
 						>
+							View case study
+						</span>
 						<span
 							aria-hidden="true"
 							class="text-hoop-300 transition-transform group-hover:translate-x-1 group-active:translate-x-1 motion-reduce:transform-none"
-							>→</span
 						>
+							→
+						</span>
 					</div>
 				</div>
 			</div>

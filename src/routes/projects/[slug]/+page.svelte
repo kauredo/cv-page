@@ -64,11 +64,11 @@
 			style="view-transition-name: project-title-{project.slug}"
 		>
 			<!-- The last word and the triangle stop stay on one line. -->
-			{project.title.slice(0, project.title.lastIndexOf(' ') + 1)}<span class="whitespace-nowrap"
-				>{project.title.slice(project.title.lastIndexOf(' ') + 1)}<Stop
+			{project.title.slice(0, project.title.lastIndexOf(' ') + 1)}<span class="whitespace-nowrap">
+				{project.title.slice(project.title.lastIndexOf(' ') + 1)}<Stop
 					class="text-hoop-500 dark:text-hoop-400"
-				/></span
-			>
+				/>
+			</span>
 		</h1>
 
 		<p

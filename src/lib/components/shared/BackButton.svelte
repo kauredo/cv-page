@@ -11,7 +11,8 @@
 	<span
 		aria-hidden="true"
 		class="transition-transform duration-200 group-hover:-translate-x-1 group-active:-translate-x-1 motion-reduce:transform-none"
-		>←</span
 	>
+		←
+	</span>
 	{text}
 </a>

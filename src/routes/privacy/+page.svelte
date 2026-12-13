@@ -16,8 +16,9 @@
 			<span
 				aria-hidden="true"
 				class="transition-transform duration-200 group-hover:-translate-x-1 group-active:-translate-x-1 motion-reduce:transform-none"
-				>←</span
 			>
+				←
+			</span>
 			Home
 		</a>
 		<span class="eyebrow text-slate-600 dark:text-slate-400">Updated 17 Nov 2026</span>
@@ -28,8 +29,9 @@
 		<h1
 			class="font-display text-5xl leading-[0.9] font-bold tracking-tight text-slate-900 sm:text-6xl lg:text-7xl dark:text-white"
 		>
-			What this site <span class="text-hoop-500 dark:text-hoop-400 font-medium italic">keeps</span
-			><Stop class="text-hoop-500 dark:text-hoop-400" />
+			What this site <span class="text-hoop-500 dark:text-hoop-400 font-medium italic">
+				keeps
+			</span><Stop class="text-hoop-500 dark:text-hoop-400" />
 		</h1>
 		<p class="mt-6 max-w-md text-lg leading-relaxed text-slate-700 dark:text-slate-300">
 			Not much. This is a portfolio run by me, Vasco Kaufmann Figueiredo, from Lisbon. Here is
@@ -90,8 +92,9 @@
 				<a
 					href="/contact"
 					class="text-vasco-700 decoration-vasco-500/40 hover:text-hoop-600 hover:decoration-hoop-500 focus-visible:ring-vasco-500 dark:text-vasco-300 dark:hover:text-hoop-400 rounded underline underline-offset-4 transition-colors focus-visible:ring-2 focus-visible:outline-none"
-					>contact form</a
-				>. I'll delete it and tell you once it's gone.
+				>
+					contact form
+				</a>. I'll delete it and tell you once it's gone.
 			</p>
 		</section>
 	</div>

@@ -77,11 +77,13 @@
 		<h1
 			class="font-display text-[clamp(4rem,16vw,12rem)] leading-[0.85] font-black tracking-[-0.03em] text-slate-900 dark:text-white"
 		>
-			{status === 404 ? 'Air ' : ''}<span class="whitespace-nowrap"
-				>{status === 404 ? 'ball' : 'Foul'}<span
-					class="airball-period text-hoop-500 dark:text-hoop-400"><Stop /></span
-				></span
-			>
+			{status === 404 ? 'Air ' : ''}<span class="whitespace-nowrap">
+				{status === 404 ? 'ball' : 'Foul'}<span
+					class="airball-period text-hoop-500 dark:text-hoop-400"
+				>
+					<Stop />
+				</span>
+			</span>
 		</h1>
 
 		<div class="mt-10 max-w-xl space-y-4">
