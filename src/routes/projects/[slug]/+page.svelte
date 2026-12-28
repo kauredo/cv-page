@@ -89,7 +89,7 @@
 				<img
 					src={project.images[0]}
 					style="view-transition-name: project-image-{project.slug}-0"
-					alt={project.title}
+					alt={project.imageAlts?.[0] ?? project.title}
 					class="aspect-video w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.02] group-active:scale-[1.02] motion-reduce:transform-none"
 					width="1024"
 					height="576"
@@ -120,7 +120,7 @@
 								<img
 									src={image}
 									style="view-transition-name: project-image-{project.slug}-{i + 1}"
-									alt={`${project.title} screenshot ${i + 1}`}
+									alt={project.imageAlts?.[i + 1] ?? `${project.title} screenshot ${i + 1}`}
 									class="aspect-video w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.04] group-active:scale-[1.04] motion-reduce:transform-none"
 									width="512"
 									height="288"
@@ -192,5 +192,6 @@
 	isOpen={selectedImage !== null}
 	imageSrc={selectedImage ?? ''}
 	altText={project.title}
+	imageAlts={project.imageAlts}
 	{closeModal}
 />

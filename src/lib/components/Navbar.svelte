@@ -71,7 +71,7 @@
 				>
 					{link.label}
 					<span
-						class="bg-vasco-500/0 group-hover:bg-hoop-500 group-active:bg-hoop-500 h-px w-3 transition-all"
+						class="bg-vasco-500/0 group-hover:bg-hoop-500 group-active:bg-hoop-500 h-px w-3 transition-all max-[359px]:hidden"
 						aria-hidden="true"
 					></span>
 					{#if isActive(link.href)}

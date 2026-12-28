@@ -20,10 +20,9 @@
 	const categories = {
 		All: 'all',
 		Frontend: ['React', 'TypeScript', 'TailwindCSS', 'SvelteKit'],
-		Backend: ['Ruby on Rails', 'Sinatra', 'PostgreSQL'],
+		Backend: ['Ruby on Rails', 'Sinatra', 'PostgreSQL', 'Convex'],
 		'APIs & Integration': ['Google Calendar API', 'OAuth', 'Web Scraping'],
-		DevOps: ['Fly.io'],
-		Other: ['SEO', 'CLI', 'Open Source']
+		Other: ['CLI', 'Open Source']
 	};
 
 	const categoryKeys = Object.keys(categories);

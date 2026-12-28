@@ -8,7 +8,7 @@ const baseUrl = 'https://www.vascokf.com';
 const line = (p: (typeof projects)[number]) =>
 	p.slug === 'upspeech'
 		? `- [UpSpeech](${baseUrl}/projects/upspeech): where I am co-founder and CTO.`
-		: `- [${p.title}](${baseUrl}/projects/${p.slug}): ${p.description}`;
+		: `- [${p.title}](${baseUrl}/projects/${p.slug}): ${p.description}${'link' in p && p.link ? ` Live: ${p.link.split('?')[0]}` : ''}`;
 
 export function GET() {
 	const body = `# Vasco Kaufmann Figueiredo

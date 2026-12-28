@@ -6,6 +6,7 @@ export const load: PageLoad = async () => ({
 	pageMetaTags: cvMetaTags(
 		cv,
 		'pt_PT',
-		'Currículo de Vasco Kaufmann Figueiredo, Programador Full Stack e CTO'
+		'Currículo de Vasco Kaufmann Figueiredo, Programador Full Stack e CTO',
+		'Cofundador e CTO da UpSpeech, em Lisboa. Há seis anos que desenvolvo produtos em Rails e React, em agências, numa startup de saúde e em projetos próprios.'
 	)
 });

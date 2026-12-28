@@ -8,6 +8,9 @@ export interface Project {
 	updatedAt: string;
 	images: string[];
 	link?: string;
+	imageAlts?: string[];
+	applicationCategory?: string;
+	operatingSystem?: string;
 }
 
 export interface Experience {

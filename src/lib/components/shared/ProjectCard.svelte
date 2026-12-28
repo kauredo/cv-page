@@ -27,7 +27,7 @@
 			{#if images && images[0]}
 				<img
 					src={images[0]}
-					alt={`Screenshot of ${title}`}
+					alt={project.imageAlts?.[0] ?? `Screenshot of ${title}`}
 					class="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.04] group-active:scale-[1.04] motion-reduce:transform-none"
 					style="view-transition-name: project-image-{slug}-0"
 					loading={priority ? 'eager' : 'lazy'}
