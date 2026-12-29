@@ -10,10 +10,10 @@
 
 	const activities: Activity[] = [
 		{
-			text: 'Building a calendar tool for all Portuguese basketball leagues',
+			text: 'Building Hallstream, so amateur clubs can stream their games with the live score',
 			variant: 'feature-orange',
 			span: 'sm:col-span-2 md:col-span-2 md:row-span-2',
-			caption: 'side-quest // shipping soon'
+			caption: 'side-quest // free and open source'
 		},
 		{ text: '3D printing a wine rack(!) using my Bambu P1S', variant: 'standard' },
 		{
@@ -42,17 +42,7 @@
 		italicWord="Now"
 		trailing
 		accent="hoop"
-	>
-		<span slot="meta" class="inline-flex items-center gap-2">
-			<span class="relative flex h-2 w-2" aria-hidden="true">
-				<span
-					class="bg-hoop-400 absolute inline-flex h-full w-full animate-ping rounded-full opacity-75"
-				></span>
-				<span class="bg-hoop-500 relative inline-flex h-2 w-2 rounded-full"></span>
-			</span>
-			Live, updated this month
-		</span>
-	</SectionHeading>
+	/>
 
 	<ul class="grid auto-rows-[minmax(140px,auto)] grid-cols-2 gap-3 sm:gap-4 md:grid-cols-4">
 		{#each activities as { text, variant, span, caption }, i (i)}

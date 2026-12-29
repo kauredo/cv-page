@@ -20,8 +20,10 @@
 			"/images/bball-stats-4.webp",
 			"/images/bball-stats-5.webp"
 		],
-		"updatedAt": "2026-10-09",
-		"link": "https://basketballstatsapp.com?utm_source=vascokf&utm_medium=portfolio&utm_campaign=cross-link"
+		"updatedAt": "2026-12-28",
+		"link": "https://www.basketballstatsapp.com?utm_source=vascokf&utm_medium=portfolio&utm_campaign=cross-link",
+		"applicationCategory": "SportsApplication",
+		"operatingSystem": "Web, iOS, Android"
 	},
 	{
 		"title": "UpSpeech",
@@ -78,7 +80,7 @@
 		"title": "Therapy Resources",
 		"slug": "resource-builder",
 		"description": "Therapists describe what they need for a session and get printable cards and games in their own illustration style.",
-		"details": "Therapists and psychologists pick a visual style once, then generate session materials in it, such as emotion cards, flashcards, board games, posters and worksheets. Gemini draws the illustrations to match the style. A Konva canvas editor handles layout, and @react-pdf exports print-ready PDFs with an optional QR code. Therapists can publish what they make to a shared marketplace for others to reuse. The app runs in English and Portuguese, and it's a separate product from UpSpeech, built for a different market.",
+		"details": "Therapists and psychologists pick a visual style once, then generate session materials in it, such as emotion cards, flashcards, board games, posters and worksheets. Gemini draws the illustrations to match the style. A Konva canvas editor handles layout, and @react-pdf exports print-ready PDFs with an optional QR code. Therapists can publish what they make to a shared marketplace for others to reuse. The app runs in English, Portuguese, Spanish, French, Italian and German, and it's a separate product from UpSpeech, built for a different market.",
 		"stack": [
 			"Next.js",
 			"TypeScript",
@@ -97,7 +99,7 @@
 			"/images/resource-builder-4.webp",
 			"/images/resource-builder-5.webp"
 		],
-		"updatedAt": "2026-10-09",
+		"updatedAt": "2026-12-28",
 		"link": "https://therapyresources.app?utm_source=vascokf&utm_medium=portfolio&utm_campaign=cross-link"
 	},
 	{
@@ -113,14 +115,16 @@
 			"/images/bball-video-4.webp"
 		],
 		"github": "https://github.com/kauredo/basketball-video-analyzer",
-		"updatedAt": "2026-10-09",
-		"link": "https://basketballvideoanalyzer.com?utm_source=vascokf&utm_medium=portfolio&utm_campaign=cross-link"
+		"updatedAt": "2026-12-28",
+		"link": "https://basketballvideoanalyzer.com?utm_source=vascokf&utm_medium=portfolio&utm_campaign=cross-link",
+		"applicationCategory": "SportsApplication",
+		"operatingSystem": "Windows, macOS, Linux"
 	},
 	{
 		"title": "Delivered Photos",
 		"slug": "delivered-photos",
 		"description": "Client galleries for photographers. Send one link, and the client hearts their picks on their phone.",
-		"details": "A photographer uploads a shoot and sends the client one link. The client hearts the photos they want, sends the picks back, and downloads the finals. Two React and Vite apps, the photographer dashboard and the client gallery, share auth and schema on a Convex backend in a pnpm monorepo. Originals sit in S3 behind presigned URLs, and Dodo handles payments. It competes with Pixieset and ShootProof by being faster and simpler for photographers who deliver digitally.",
+		"details": "A photographer uploads a shoot and sends the client one link. The client hearts the photos they want, sends the picks back, and downloads the finals. Two React and Vite apps, the photographer dashboard and the client gallery, share auth and schema on a Convex backend in a pnpm monorepo. Originals sit in Cloudflare R2 behind presigned URLs, and Dodo handles payments. It competes with Pixieset and ShootProof by being faster and simpler for photographers who deliver digitally.",
 		"stack": [
 			"Convex",
 			"React",
@@ -129,7 +133,7 @@
 			"TailwindCSS",
 			"shadcn/ui",
 			"TanStack Router",
-			"AWS S3",
+			"Cloudflare R2",
 			"Dodo Payments"
 		],
 		"images": [
@@ -139,7 +143,7 @@
 			"/images/delivered-photos-4.webp",
 			"/images/delivered-photos-5.webp"
 		],
-		"updatedAt": "2026-10-09",
+		"updatedAt": "2026-12-28",
 		"link": "https://delivered.photos?utm_source=vascokf&utm_medium=portfolio&utm_campaign=cross-link"
 	},
 	{
@@ -159,6 +163,28 @@
 		"link": "https://calendariofpb.pt?utm_source=vascokf&utm_medium=portfolio&utm_campaign=cross-link"
 	},
 	{
+		"title": "Hallstream",
+		"slug": "hallstream",
+		"description": "Free app that puts the live score on an amateur club's YouTube stream, from the hall's scoreboard or from a phone.",
+		"details": "Hallstream runs on a laptop in the hall, on Windows, macOS or Linux. It reads the score and clock from a Stramatel Stream Box over Bluetooth, or takes them from someone scoring on a phone. Then it draws the scoreboard in the club's colours as an OBS browser source and creates the YouTube broadcast. The phone scorer covers basketball, futsal, handball, volleyball and soccer, but it hasn't been used at a game yet. The Stramatel connection is only tested on basketball and on Windows, and I wrote the Daktronics and Bodet readers from their manuals without a real console to try them on. It's written in Go, it's open source, and it's still early.",
+		"stack": ["Go", "JavaScript", "OBS", "Bluetooth", "Open Source"],
+		"images": [
+			"/images/hallstream-1.webp",
+			"/images/hallstream-2.webp",
+			"/images/hallstream-3.webp"
+		],
+		"imageAlts": [
+			"Hallstream's final score screen, with the points per quarter and the club's sponsors",
+			"Hallstream's control panel, choosing the look of the on-air scoreboard",
+			"Hallstream's phone scoring page, with points, fouls, timeouts and the game clock"
+		],
+		"github": "https://github.com/kauredo/hallstream",
+		"updatedAt": "2026-12-28",
+		"link": "https://hallstream.com?utm_source=vascokf&utm_medium=portfolio&utm_campaign=cross-link",
+		"applicationCategory": "MultimediaApplication",
+		"operatingSystem": "Windows, macOS, Linux"
+	},
+	{
 		"title": "CoinSprout",
 		"slug": "coinsprout",
 		"description": "Money tracker for individuals and couples. Drop in a bank statement and it sorts every row for you.",
@@ -170,8 +196,8 @@
 			"/images/coinsprout-3.webp",
 			"/images/coinsprout-4.webp"
 		],
-		"updatedAt": "2026-10-09",
-		"link": "https://coin-sprout.com?utm_source=vascokf&utm_medium=portfolio&utm_campaign=cross-link"
+		"updatedAt": "2026-12-28",
+		"link": "https://www.coin-sprout.com?utm_source=vascokf&utm_medium=portfolio&utm_campaign=cross-link"
 	},
 	{
 		"title": "KidShare",

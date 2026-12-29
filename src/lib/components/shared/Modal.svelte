@@ -6,6 +6,7 @@
 	export let images: string[] = [];
 	export let imageSrc: string = '';
 	export let altText: string = '';
+	export let imageAlts: string[] | undefined = undefined;
 	export let closeModal: () => void;
 
 	let currentIndex = 0;
@@ -185,7 +186,7 @@
 
 				<img
 					src={imageSrc}
-					alt={altText}
+					alt={imageAlts?.[currentIndex] ?? altText}
 					class="h-full w-full object-contain p-4"
 					on:load={handleImageLoad}
 					width="1280"
